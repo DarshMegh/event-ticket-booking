@@ -1,0 +1,66 @@
+TAP version 13
+# (node:448) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: registers, logs in, rejects duplicates and bad passwords
+ok 1 - registers, logs in, rejects duplicates and bad passwords
+  ---
+  duration_ms: 234.258197
+  type: 'test'
+  ...
+# Subtest: rejects duplicate event code on add and update
+ok 2 - rejects duplicate event code on add and update
+  ---
+  duration_ms: 77.934461
+  type: 'test'
+  ...
+# Subtest: rejects invalid ticket counts without changing seats
+ok 3 - rejects invalid ticket counts without changing seats
+  ---
+  duration_ms: 84.666639
+  type: 'test'
+  ...
+# Subtest: booking stores total at current price and reduces seats
+ok 4 - booking stores total at current price and reduces seats
+  ---
+  duration_ms: 77.983522
+  type: 'test'
+  ...
+# Subtest: cannot book a started event
+ok 5 - cannot book a started event
+  ---
+  duration_ms: 76.152279
+  type: 'test'
+  ...
+# Subtest: only the owner cancels, once, before start
+ok 6 - only the owner cancels, once, before start
+  ---
+  duration_ms: 75.348282
+  type: 'test'
+  ...
+# Subtest: adds seats and searches upcoming events
+ok 7 - adds seats and searches upcoming events
+  ---
+  duration_ms: 77.091094
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 805.524403
+# start of coverage report
+# -----------------------------------------------------------------
+# file             | line % | branch % | funcs % | uncovered lines
+# -----------------------------------------------------------------
+# src              |        |          |         | 
+#  service.js      |  97.41 |    84.72 |   93.55 | 70-72
+# test             |        |          |         | 
+#  service.test.js | 100.00 |   100.00 |  100.00 | 
+# -----------------------------------------------------------------
+# all files        |  98.29 |    88.17 |   96.00 | 
+# -----------------------------------------------------------------
+# end of coverage report
