@@ -1,0 +1,4 @@
+@import "tailwindcss";
+body { @apply bg-indigo-950 text-indigo-50; font-family: 'Bricolage Grotesque', system-ui, sans-serif; }
+input { @apply w-full rounded border border-indigo-300 bg-white px-3 py-2 text-indigo-950; }
+button { @apply rounded bg-amber-400 px-4 py-2 font-bold text-indigo-950 disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-white; }
