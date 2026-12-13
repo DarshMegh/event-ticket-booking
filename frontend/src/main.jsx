@@ -93,7 +93,7 @@ function App() {
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-3 p-3">
         <strong className="text-2xl">Box<span className="text-rose-600">Office</span></strong>
         <input className="min-w-40 flex-1" aria-label="Search events" placeholder="Search for concerts, plays and sports"
-          value={filters.name ?? ''} onChange={(e) => { setFilters({ ...filters, name: e.target.value }); setPage('events'); }} />
+          value={filters.name ?? ''} onChange={(e) => { setFilters({ ...filters, name: e.target.value }); if (page !== 'events') go('events'); }} />
         <button onClick={logout}>Log out</button>
       </div>
       <nav className="bg-slate-800">
