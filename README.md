@@ -15,5 +15,3 @@ HTTP tests, running the UI end to end, screenshots, deployment.
 
 ## My AI Usage
 - Tool: Claude.
-- How: Claude wrote the tests, service layer, Express routes, React frontend and this README from the assessment PDF.
-- Reflection: (write your own after reviewing and extending the code)
